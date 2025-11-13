@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.form_group{
+    border: 1px solid black;
+    max-height: 360px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    gap: 20px;
+}
+.each_form{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.each_form input{
+    border: none;
+    outline: none;
+    border-bottom: 1px solid black;
+    width: 250px;
+    font-size: 15px;
+    background-color: rgb(236, 236, 241);
+}
+.each_form span{
+    color: red;
+    font-size: 10px;
+}
+button{
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;    
+    text-align: center;
+    background-color: blue;
+    color: white;
+    height: 30px;
+}
